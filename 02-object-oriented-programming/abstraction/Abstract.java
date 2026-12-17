@@ -1,4 +1,3 @@
-package Advanced_Java;
 abstract class car{
     public void start(){
         System.out.println("Car is starting");
