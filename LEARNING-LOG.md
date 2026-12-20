@@ -1,5 +1,18 @@
 # Learning log
 
+## 2026-12-20 (Pakistan time)
+
+- Practiced @FunctionalInterface, @Override, anonymous implementations, parameterized lambda expressions, try/catch/finally, multiple catch blocks and explicit throw.
+- Exercises:
+  - [ExceptionHandling.java](04-exception-handling/ExceptionHandling.java)
+  - [ExceptionHandling2.java](04-exception-handling/ExceptionHandling2.java)
+  - [ExceptionThrow.java](04-exception-handling/ExceptionThrow.java)
+  - [functionalInterface.java](03-advanced-java/functional-interfaces/functionalInterface.java)
+  - [LambdaExp.java](03-advanced-java/lambdas/LambdaExp.java)
+- All five compiled locally after removing the old package declaration. Four ran successfully; ExceptionThrow handled inputs 10 and 0 but failed for 0 and 0 due to division by zero inside the catch block.
+- ExceptionHandling2 currently exercises only the arithmetic catch; later statements are skipped after the first exception.
+- Next: fix the edge case, practice throws and custom exceptions, then collections. Study duration not recorded.
+
 ## 2026-12-19 (Pakistan time)
 
 - Practiced interface implementation, multiple interface inheritance, interface constants, abstract classes implementing interfaces, polymorphism, and anonymous inner classes.
